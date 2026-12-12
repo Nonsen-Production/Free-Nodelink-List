@@ -70,5 +70,16 @@
             "name": "TriniumHost",
             "website": "https://triniumhost.com"
         }
+    },
+    {
+        "title": "CrateHost Free",
+        "host": "lavalink-free.cratehost.in",
+        "port": 443,
+        "password": "https://cratehost.in",
+        "secure": true,
+        "author": {
+            "name": "CrateHost",
+            "website": "https://cratehost.in/lavalink"
+        }
     }
 ]
